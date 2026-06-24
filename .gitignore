@@ -1,0 +1,51 @@
+# ===== LARGE DATA FILES (regenerate via data_pipeline) =====
+raw_data/
+clean_data/
+dirty_data/
+model_artifacts/
+
+# ===== DATABASE =====
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# ===== PYTHON =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== NODE / FRONTEND =====
+node_modules/
+dist/
+.vite/
+*.log
+
+# ===== MACOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ===== IDE / EDITOR =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== ENV / SECRETS =====
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
